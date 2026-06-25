@@ -33,7 +33,7 @@ A web interface for SEACR analysis can be found at https://seacr.fredhutch.org
 
 ## Usage: 
 
-	bash SEACR_1.3.sh experimental bedgraph [control bedgraph | numeric threshold] ["norm" | "non"] ["relaxed" | "stringent"] output prefix
+	bash SEACR_1.3.sh experimental_bedgraph [control_bedgraph | numeric_threshold] ["norm" | "non"] ["relaxed" | "stringent"] output_prefix
 
 ## Description of input fields:
 
